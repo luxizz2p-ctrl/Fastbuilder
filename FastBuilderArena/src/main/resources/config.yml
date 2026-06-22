@@ -1,0 +1,251 @@
+# Largura da arena em cada lado do spawn (ex: 4 = spawn +/- 4 blocos em X e Z)
+global-width: 4
+
+# Y minimo global — se o jogador cair abaixo disso reseta (pode ser sobrescrito por arena)
+global-min-y: 0.0
+
+arenas: {}
+
+scoreboard:
+  enabled: true
+  title: '&b&lFASTBUILDER'
+  leaderboard: "&b&l<p>: &f<t>"
+  scores:
+    14: "&a&7&b&lPb:"
+    13: "&b&7&f%pb%"
+    12: "&c&7"
+    11: "&d&7&b&lTime:"
+    10: "&e&7&f%time%"
+    9:  "&f&7&b&lBlocos:"
+    8:  "&1&7&f%blocks%"
+    7:  "&2&7"
+    6:  "&3&7&b&lTop-3:"
+    5:  "&4&7%leader_1%"
+    4:  "&5&7%leader_2%"
+    3:  "&6&7%leader_3%"
+    2:  "&7&7"
+    1:  "&8&bBrnCraft.roxycloud.com.br"
+
+title:
+  score:
+    title: "&f%time%"
+    subtitle: "&b%pontos%"
+
+score:
+  enabled: true
+  sound: NOTE_PLING
+  volume: 1.0
+  pitch: 1.0
+
+personal-best:
+  enabled: true
+  sound: FIREWORK_BLAST
+  volume: 1.0
+  pitch: 1.2
+
+hotbar:
+  block-slot: 0
+  pickaxe-slot: 1
+  islands:
+    slot: 3
+    material: FIREWORK_CHARGE
+    name: "&e&lIlhas"
+    lore:
+      - "&7Clique direito para ver as ilhas."
+  replays:
+    slot: 6
+    material: BOOK
+    name: "&b&lReplays"
+    lore:
+      - "&7Clique direito para ver seus replays."
+  menu:
+    slot: 7
+    material: EMERALD
+    name: "&a&lMenu"
+    lore:
+      - "&7Clique direito para abrir a loja."
+
+replay-hotbar:
+  step-back:
+    slot: 0
+    material: STICK
+    data: 0
+    name: "&c&l◄ -0.050s"
+    lore:
+      - "&7Clique direito para voltar 1 tick."
+  pause:
+    slot: 1
+    material: INK_SACK
+    data: 10
+    name: "&e&l⏸ Pausar / ▶ Reproduzir"
+    lore:
+      - "&7Clique direito para pausar/retomar."
+  step-forward:
+    slot: 2
+    material: BLAZE_ROD
+    data: 0
+    name: "&a&l+0.050s ►"
+    lore:
+      - "&7Clique direito para avancar 1 tick."
+  exit:
+    slot: 8
+    material: BARRIER
+    data: 0
+    name: "&c&lSair do Replay"
+    lore:
+      - "&7Clique direito para encerrar."
+
+blocks:
+  0:
+    item: "SANDSTONE:0"
+    price: 0
+  1:
+    item: "RED_SANDSTONE:0"
+    price: 0
+  2:
+    item: "WOOL:14"
+    price: 200
+  3:
+    item: "WOOL:1"
+    price: 200
+  4:
+    item: "WOOL:4"
+    price: 200
+  5:
+    item: "WOOL:5"
+    price: 200
+  6:
+    item: "WOOL:13"
+    price: 200
+  7:
+    item: "WOOL:3"
+    price: 200
+  8:
+    item: "WOOL:9"
+    price: 200
+  9:
+    item: "WOOL:11"
+    price: 200
+  10:
+    item: "WOOL:10"
+    price: 200
+  11:
+    item: "WOOL:2"
+    price: 200
+  12:
+    item: "WOOL:6"
+    price: 200
+  13:
+    item: "WOOL:12"
+    price: 200
+  14:
+    item: "WOOL:0"
+    price: 200
+  15:
+    item: "WOOL:8"
+    price: 200
+  16:
+    item: "WOOL:7"
+    price: 200
+  17:
+    item: "WOOL:15"
+    price: 200
+  18:
+    item: "STAINED_GLASS:14"
+    price: 200
+  19:
+    item: "STAINED_GLASS:1"
+    price: 200
+  20:
+    item: "STAINED_GLASS:4"
+    price: 200
+  21:
+    item: "STAINED_GLASS:5"
+    price: 200
+  22:
+    item: "STAINED_GLASS:13"
+    price: 200
+  23:
+    item: "STAINED_GLASS:3"
+    price: 200
+  24:
+    item: "STAINED_GLASS:9"
+    price: 200
+  25:
+    item: "STAINED_GLASS:11"
+    price: 200
+  26:
+    item: "STAINED_GLASS:10"
+    price: 200
+  27:
+    item: "STAINED_GLASS:2"
+    price: 200
+  28:
+    item: "STAINED_GLASS:6"
+    price: 200
+  29:
+    item: "STAINED_GLASS:12"
+    price: 200
+  30:
+    item: "STAINED_GLASS:0"
+    price: 200
+  31:
+    item: "STAINED_GLASS:8"
+    price: 200
+  32:
+    item: "STAINED_GLASS:7"
+    price: 200
+  33:
+    item: "STAINED_GLASS:15"
+    price: 200
+  34:
+    item: "MELON_BLOCK:0"
+    price: 200
+  35:
+    item: "ENDER_PORTAL_FRAME:0"
+    price: 200
+  36:
+    item: "ENDER_STONE:0"
+    price: 200
+  37:
+    item: "SLIME_BLOCK:0"
+    price: 200
+  38:
+    item: "QUARTZ_BLOCK:0"
+    price: 200
+  39:
+    item: "STONE_SLAB2:0"
+    price: 200
+  40:
+    item: "IRON_ORE:0"
+    price: 500
+  41:
+    item: "GOLD_ORE:0"
+    price: 500
+  42:
+    item: "EMERALD_ORE:0"
+    price: 500
+  43:
+    item: "DIAMOND_ORE:0"
+    price: 500
+  44:
+    item: "IRON_BLOCK:0"
+    price: 1000
+  45:
+    item: "GOLD_BLOCK:0"
+    price: 1000
+  46:
+    item: "EMERALD_BLOCK:0"
+    price: 1000
+  47:
+    item: "DIAMOND_BLOCK:0"
+    price: 1000
+  48:
+    item: "BEDROCK:0"
+    price: 1000
+  49:
+    item: "BARRIER:0"
+    price: 1000
+  50:
+    item: "PACKED_ICE:0"
+    price: 1000

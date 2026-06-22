@@ -1,0 +1,22 @@
+name: FastBuilderArena
+main: com.fastbuilder.FastBuilderArena
+version: 1.0.0
+api-version: 1.8
+description: FastBuilder Minigame - construa a ponte mais rapido!
+authors: [FastBuilderArena]
+
+commands:
+  arena:
+    description: Gerencia as arenas do FastBuilder
+    usage: |
+      /arena join <nome>            - Entrar na arena (todos)
+      /arena leave                  - Sair da arena (todos)
+      /arena setspawn <ilha> <nome> - Define spawn da ilha (admin)
+      /arena sety <nome> [y]        - Define o Y minimo (admin)
+      /arena list                   - Lista todas as arenas (admin)
+      /arena delete <nome>          - Deleta uma arena (admin)
+
+permissions:
+  arena.admin:
+    description: Permite gerenciar arenas (setspawn, sety, list, delete)
+    default: op

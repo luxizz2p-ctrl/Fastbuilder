@@ -1,0 +1,62 @@
+# Mundos onde o FastBuilder opera (lista de world names)
+# O plugin aceita jogadores nesses mundos e gera as ilhas neles.
+worlds:
+  - world
+
+# Configuracao global das ilhas geradas
+islands:
+  maps: 30           # Quantas ilhas existem por modo (slots para jogadores simultaneos)
+  spacing: 13        # Distancia em blocos entre o centro de cada ilha
+
+# Posicao base de cada ilha (relativa ao centro da ilha * spacing)
+# A ilha 0 fica em x=0, ilha 1 em x=spacing, ilha 2 em x=spacing*2, etc.
+island_base:
+  x: 0.5
+  y: 65
+  z: 0.5
+  yaw: 0
+  pitch: 0
+
+# Offset do pos1/pos2 da regiao de blocos (relativo ao spawn da ilha)
+region:
+  pos1:
+    x: 4.5
+    y: -5
+    z: -3.5
+  pos2:
+    x: -2.5
+    y: 0
+    z: 3.5
+
+# Modos disponiveis
+# distance: distancia em Z do spawn ate o end (quantos blocos de ponte)
+# distance_up: diferenca de altura entre spawn e end
+# schematic_start: schematic da ilha de spawn (pasta schematics/)
+# schematic_end: schematic da ilha de chegada (pasta schematics/)
+# min_y: Y minimo — cair abaixo disso reseta o jogador
+# Para adicionar um modo novo, basta copiar um bloco e configurar.
+modes:
+  exshort:
+    distance: 16
+    distance_up: 1
+    schematic_start: spawn-year
+    schematic_end: end-year
+    min_y: 55
+  short:
+    distance: 28
+    distance_up: 3
+    schematic_start: spawn-year
+    schematic_end: end-year
+    min_y: 55
+  normal:
+    distance: 51
+    distance_up: 6
+    schematic_start: spawn-year
+    schematic_end: end-year
+    min_y: 55
+  long:
+    distance: 83
+    distance_up: 10
+    schematic_start: spawn-year
+    schematic_end: end-year
+    min_y: 55
